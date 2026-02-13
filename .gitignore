@@ -1,0 +1,8 @@
+*.class
+.jython_cache/
+.autorize/
+.idea/
+.vscode/
+*.log
+*.pyc
+__pycache__/
